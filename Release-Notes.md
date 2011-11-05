@@ -8,6 +8,6 @@ _November 5, 2011_
 1.0.0
 -----
 
-_January 18, 2011_
+_January 18, 2010_
 
 *   First public release!
