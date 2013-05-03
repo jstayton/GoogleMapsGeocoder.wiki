@@ -1,5 +1,12 @@
 **GoogleMapsGeocoder adheres to [Semantic Versioning](http://semver.org).**
 
+2.0.2
+-----
+
+_May 2, 2013_
+
+*   Fixed mis-typed `$his` instead of `$this`. Thanks to [Wolg](https://github.com/Wolg) for the pull request!
+
 2.0.1
 -----
 
