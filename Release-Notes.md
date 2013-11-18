@@ -1,5 +1,12 @@
 **GoogleMapsGeocoder adheres to [Semantic Versioning](http://semver.org).**
 
+2.0.3
+-----
+
+_November 18, 2013_
+
+*   Composer now autoloads GoogleMapsGeocoder. Thanks to [cbschuld](https://github.com/cbschuld) for the pull request!
+
 2.0.2
 -----
 
