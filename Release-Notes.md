@@ -1,5 +1,13 @@
 **GoogleMapsGeocoder adheres to [Semantic Versioning](http://semver.org).**
 
+2.1.0
+-----
+
+_December 29, 2013_
+
+*   Added support for Business clients! New methods: [setClientId](http://jstayton.github.io/GoogleMapsGeocoder/classes/GoogleMapsGeocoder.html#method_setClientId), [getClientId](http://jstayton.github.io/GoogleMapsGeocoder/classes/GoogleMapsGeocoder.html#method_getClientId), [setSigningKey](http://jstayton.github.io/GoogleMapsGeocoder/classes/GoogleMapsGeocoder.html#method_setSigningKey), [getSigningKey](http://jstayton.github.io/GoogleMapsGeocoder/classes/GoogleMapsGeocoder.html#method_getSigningKey), and [isBusinessClient](http://jstayton.github.io/GoogleMapsGeocoder/classes/GoogleMapsGeocoder.html#method_isBusinessClient). Thanks to [Ben Speakman](https://github.com/Ben-Speakman) for the pull request!
+*   Added new constants: [URL_DOMAIN](http://jstayton.github.io/GoogleMapsGeocoder/classes/GoogleMapsGeocoder.html#constant_URL_DOMAIN) and [URL_PATH](http://jstayton.github.io/GoogleMapsGeocoder/classes/GoogleMapsGeocoder.html#constant_URL_PATH).
+
 2.0.3
 -----
 
