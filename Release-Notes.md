@@ -1,5 +1,12 @@
 **GoogleMapsGeocoder adheres to [Semantic Versioning](http://semver.org).**
 
+2.2.0
+-----
+
+_June 24, 2015_
+
+*   Added support for API key. Thanks to [Mike Joseph](https://github.com/mikejoseph) and others for the pull requests!
+
 2.1.0
 -----
 
