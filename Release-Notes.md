@@ -1,5 +1,12 @@
 **GoogleMapsGeocoder adheres to [Semantic Versioning](http://semver.org).**
 
+2.2.1
+-----
+
+_June 25, 2015_
+
+*   Fixed bug in `setBounds` that caused the northeast latitude to be used for the longitude. Thanks to [Kaitlin Jaffe](https://github.com/dancingshell) for the pull request!
+
 2.2.0
 -----
 
