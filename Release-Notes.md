@@ -1,5 +1,16 @@
 **GoogleMapsGeocoder adheres to [Semantic Versioning](http://semver.org).**
 
+2.3.0
+-----
+
+_September 3, 2015_
+
+*   Added support for result type. Thanks to [Alexei Plotnikov](https://github.com/pasxel) for the pull request!
+*   Added support for location type.
+*   Added newer status constant: `STATUS_UNKNOWN_ERROR`.
+*   Added newer address type constants: `TYPE_ADMIN_AREA_4`, `TYPE_ADMIN_AREA_5`, `TYPE_WARD`, `TYPE_ESTABLISHMENT`, `TYPE_PARKING`, `TYPE_POSTAL_TOWN`, `TYPE_BUS_STATION`, `TYPE_TRAIN_STATION`, and `TYPE_TRANSIT_STATION`.
+*   Sensor-related parameters (`$sensor` in `__construct`) and methods (`setSensor`, `getSensor`) are now deprecated, as it's no longer required by the Google Maps API. They will continue to work as usual until v3, at which point they will be removed.
+
 2.2.1
 -----
 
