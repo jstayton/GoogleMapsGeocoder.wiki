@@ -1,5 +1,12 @@
 **GoogleMapsGeocoder adheres to [Semantic Versioning](http://semver.org).**
 
+2.4.0
+-----
+
+_November 10, 2015_
+
+*   Added support for a stream context to be passed to `geocode`. This helps when working with a proxy, for example. Thanks to [Genti Saliu](https://github.com/gentisaliu) for the original pull request!
+
 2.3.0
 -----
 
